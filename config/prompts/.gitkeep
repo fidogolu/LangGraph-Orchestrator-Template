@@ -1,0 +1,4 @@
+# Custom routing/agent prompts can be loaded from this directory.
+# Example:
+#   config/prompts/router.yaml
+#   config/prompts/agents.yaml

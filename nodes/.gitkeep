@@ -1,0 +1,8 @@
+# Nodes directory — LangGraph node implementations go here.
+# Each node should be a self-contained async function that reads/writes state.
+#
+# Example structure:
+# nodes/
+#   ├── ingestion.py      # Data ingestion node
+#   ├── processing.py     # Core processing node
+#   └── output.py         # Output generation node

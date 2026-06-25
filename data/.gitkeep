@@ -1,0 +1,3 @@
+# This directory is reserved for input/output data files.
+# Add your data files here (e.g., input.json, config.yaml).
+# Ensure no sensitive or confidential data is committed to version control.
